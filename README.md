@@ -1,111 +1,122 @@
 <div align="center">
 
-# Hi, I'm Furkan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1f6feb,100:0a7ea4&height=200&section=header&text=Furkan%20Esmeyar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=TA1XF%20%C2%B7%20Code%20%C2%B7%20Radio%20%C2%B7%20Electronics&descSize=18&descAlignY=58" width="100%" alt="Furkan Esmeyar — TA1XF" />
 
-### Building things with software, electronics, radio and real-world systems
-
-<p>
-  <img src="https://img.shields.io/badge/Callsign-TA1XF-1f6feb?style=for-the-badge" alt="TA1XF" />
-  <img src="https://img.shields.io/badge/Focus-Embedded%20%26%20Communication%20Systems-0a7ea4?style=for-the-badge" alt="Embedded & Communication Systems" />
-  <img src="https://img.shields.io/badge/Open%20Source-Builder-238636?style=for-the-badge" alt="Open Source Builder" />
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=Embedded+systems+with+ESP32+%26+LoRa;Mesh+networks%3A+Meshtastic+%C2%B7+AREDN+%C2%B7+Reticulum;VoIP+platforms+with+Asterisk+%26+SIP;Custom+PCBs+%26+self-hosted+infrastructure" alt="Typing SVG" /></a>
 
 <p>
-  <img src="https://img.shields.io/badge/ESP32-333333?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/LoRa-0f172a?style=flat-square" alt="LoRa" />
-  <img src="https://img.shields.io/badge/Meshtastic-2563eb?style=flat-square" alt="Meshtastic" />
-  <img src="https://img.shields.io/badge/AREDN-0a7ea4?style=flat-square" alt="AREDN" />
-  <img src="https://img.shields.io/badge/Reticulum-7c3aed?style=flat-square" alt="Reticulum" />
-  <img src="https://img.shields.io/badge/Asterisk-84cc16?style=flat-square" alt="Asterisk" />
-  <img src="https://img.shields.io/badge/React-0ea5e9?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Linux-f59e0b?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-0891b2?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <a href="https://furkanesmeyar.tr/"><img src="https://img.shields.io/badge/Website-furkanesmeyar.tr-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://x.com/furkanesmeyar"><img src="https://img.shields.io/badge/X-@furkanesmeyar-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.qrz.com/db/TA1XF"><img src="https://img.shields.io/badge/QRZ-TA1XF-0a7ea4?style=for-the-badge&logo=radio&logoColor=white" alt="QRZ TA1XF" /></a>
 </p>
 
 </div>
 
----
+## 👋 About me
 
-## About me
-
-I enjoy building systems where **software, hardware, networking and communication** come together.
-
-My interests usually revolve around practical, field-oriented projects: communication platforms, embedded devices, custom PCBs, mesh networks, self-hosted infrastructure and tools that connect digital systems to the real world.
+I build systems where **software, hardware, networking and radio** meet — practical, field-oriented projects that connect digital systems to the real world: communication platforms, embedded devices, custom PCBs, mesh networks and self-hosted infrastructure.
 
 I like understanding how things work, improving them, and turning rough ideas into usable systems.
 
-## What I work on
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-- **Embedded systems** with ESP32, LoRa and sensors
-- **Communication platforms** using VoIP and Asterisk
-- **Mesh and resilient networks** such as Meshtastic, AREDN and Reticulum
-- **Custom electronics and PCB design**
-- **Linux, Docker and self-hosted infrastructure**
-- **Web dashboards and backend tools** for managing real-world systems
+**🛠️ What I work on**
 
-## 📻 Amateur Radio
+- 🔌 Embedded systems with **ESP32, LoRa** & sensors
+- ☎️ Communication platforms with **VoIP & Asterisk**
+- 🕸️ Resilient **mesh networks**
+- 🧩 Custom electronics & **PCB design**
+- 🐧 **Linux, Docker** & self-hosted infra
+- 📊 Dashboards & backends for real-world systems
 
-**Callsign:** `TA1XF`
+</td>
+    <td width="50%" valign="top">
 
-Amateur radio brings together many of the areas I enjoy most: RF, networking, electronics, software and emergency communications.
+**📻 Amateur radio · `TA1XF`**
 
-### Areas I enjoy exploring
+- 📡 LoRa & mesh communication
+- 🌐 AREDN & resilient networking
+- 🔐 Reticulum-based communication
+- 🗼 Repeaters & RF infrastructure
+- 🚨 Emergency & off-grid comms
+- 🔧 Custom radio-related hardware
 
-- LoRa and mesh communication
-- AREDN and resilient networking
-- Reticulum-based communication systems
-- Repeaters and RF infrastructure
-- Emergency and off-grid communication
-- Custom radio-related hardware
+</td>
+  </tr>
+</table>
+
+## 🚀 Featured project
+
+<table>
+  <tr>
+    <td>
+
+### [📟 RadioFoundry-TR](https://github.com/furkanesmeyar/RadioFoundry-TR)
+
+Turkish UI, OSM-style map with **APRS**, band scope and menu icons for **DMR radios (DM-1701)**. Based on RadioFoundry, maintained by TA1XF.
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![DMR](https://img.shields.io/badge/DMR-0f172a?style=flat-square)
+![APRS](https://img.shields.io/badge/APRS-0a7ea4?style=flat-square)
+![Firmware](https://img.shields.io/badge/Firmware-7c3aed?style=flat-square)
+
+</td>
+  </tr>
+</table>
 
 ## 🧰 Tech stack
 
-### Software
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Asterisk](https://img.shields.io/badge/Asterisk-86B300?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Software & infrastructure**
 
-### Infrastructure
+<img src="https://skillicons.dev/icons?i=ts,react,nodejs,postgres,git,linux,docker,arduino,cpp,c&perline=10" alt="Software stack" />
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![WSL](https://img.shields.io/badge/WSL-4D4D4D?style=flat-square)
-![Self-Hosting](https://img.shields.io/badge/Self--Hosting-111827?style=flat-square)
-![Virtualization](https://img.shields.io/badge/Virtualization-6b7280?style=flat-square)
-
-### Hardware
+**Hardware · Radio · Networking**
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![LoRa](https://img.shields.io/badge/LoRa-0f172a?style=flat-square)
-![KiCad](https://img.shields.io/badge/KiCad-314CB6?style=flat-square)
+![KiCad](https://img.shields.io/badge/KiCad-314CB6?style=flat-square&logo=kicad&logoColor=white)
 ![PCB Design](https://img.shields.io/badge/PCB%20Design-065f46?style=flat-square)
-![Sensors](https://img.shields.io/badge/Sensors-7c3aed?style=flat-square)
 ![Power Electronics](https://img.shields.io/badge/Power%20Electronics-b45309?style=flat-square)
-
-### Radio / Networking
-
 ![Meshtastic](https://img.shields.io/badge/Meshtastic-2563eb?style=flat-square)
 ![AREDN](https://img.shields.io/badge/AREDN-0a7ea4?style=flat-square)
 ![Reticulum](https://img.shields.io/badge/Reticulum-7c3aed?style=flat-square)
-![SIP](https://img.shields.io/badge/SIP-15803d?style=flat-square)
-![VoIP](https://img.shields.io/badge/VoIP-1d4ed8?style=flat-square)
+![Asterisk](https://img.shields.io/badge/Asterisk-86B300?style=flat-square)
+![SIP / VoIP](https://img.shields.io/badge/SIP%20%2F%20VoIP-1d4ed8?style=flat-square)
+![Self-Hosting](https://img.shields.io/badge/Self--Hosting-111827?style=flat-square)
+
+</div>
+
+## 📈 GitHub stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages" />
+</picture>
+
+</div>
 
 ## 🔭 Current focus
 
 - Building communication systems that combine software and RF
-- Designing compact custom hardware projects
+- Designing compact custom hardware
 - Experimenting with mesh and resilient networking
 - Developing dashboards and control interfaces for infrastructure
 - Using open-source tools and self-hosted systems wherever practical
 
-## ⚡ A principle I like
+<div align="center">
 
-> Build systems that remain useful even when conditions are not ideal.
----
+**73 de TA1XF** 📡
 
-Still learning, experimenting and building.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a7ea4,50:1f6feb,100:0f172a&height=100&section=footer" width="100%" alt="" />
+
+</div>
