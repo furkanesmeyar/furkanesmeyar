@@ -18,9 +18,9 @@ I build systems where **software, hardware, networking and radio** meet — prac
 
 I like understanding how things work, improving them, and turning rough ideas into usable systems.
 
-<table>
+<table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <td width="1000" valign="top">
 
 **🛠️ What I work on**
 
@@ -32,7 +32,7 @@ I like understanding how things work, improving them, and turning rough ideas in
 - 📊 Dashboards & backends for real-world systems
 
 </td>
-    <td width="50%" valign="top">
+    <td width="1000" valign="top">
 
 **📻 Amateur radio · `TA1XF`**
 
@@ -47,11 +47,23 @@ I like understanding how things work, improving them, and turning rough ideas in
   </tr>
 </table>
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
-<table>
+<table align="center">
   <tr>
-    <td>
+    <td width="1000" valign="top">
+
+### [📡 aselsan-igate](https://github.com/furkanesmeyar/aselsan-igate)
+
+ESP32 firmware that turns an **ASELSAN 4021/4025** radio (yATOLYE) into a low-cost **APRS iGate + digipeater**, with a web panel, live station map and [browser-based flashing](https://services.furkanesmeyar.tr/aselsan-igate/).
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![APRS](https://img.shields.io/badge/APRS-0a7ea4?style=flat-square)
+![RS232](https://img.shields.io/badge/RS232-374151?style=flat-square)
+
+</td>
+    <td width="1000" valign="top">
 
 ### [📟 RadioFoundry-TR](https://github.com/furkanesmeyar/RadioFoundry-TR)
 
